@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+backend.out
+backend.err
+streamlit.out
+streamlit.err
+.env
+.env.local
+venv/
+data/*.db
